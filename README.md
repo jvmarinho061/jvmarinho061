@@ -1,20 +1,16 @@
 <div align="center">
 
-# 👋 Olá, eu sou o João Vitor
+# Olá, eu sou o João!
 
-### Desenvolvedor Mobile • Estudante de ADS • Apaixonado por Tecnologia
-
-🚀 Construindo soluções modernas com **Flutter** e explorando o ecossistema mobile.
+### Desenvolvedor Mobile • Engenheiro de Software
 
 </div>
 
 ---
 
 ## 🧑‍💻 Sobre mim
-
-- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**
 - 📱 Foco em **Desenvolvimento Mobile** com Flutter
-- 🌱 Em constante evolução com **Flutter** e **Firebase**
+- 🌱 Em constante evolução com **Flutter** e **Java**
 - 💡 Curto código limpo, UI bem feita e boas práticas
 - 📍 **Natal — RN, Brasil**
 - 📫 **Contato:** `jvmarinhohoracio@outlook.com`
